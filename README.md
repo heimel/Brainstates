@@ -1,16 +1,18 @@
 # Brainstates #
 
-Matlab live script for teaching methods to find or visualize latent structure in neural data.
+MATLAB live scripts for exploring hidden structure in behavioral and neural data.
 
-2024, Alexander Heimel
+Start with [hmm_behavior_brain_tutorial.m](hmm_behavior_brain_tutorial.m) in the MATLAB Live Editor. It introduces hidden Markov models with simple examples, then applies discrete and Gaussian HMMs to simulated animal speed and mouse V1 spiking data.
 
-Table of contents in brainstates.mlx
+[brainstates.m](brainstates.m) is a tutorial focused more on analysing neural data. It covers:
+
 1. Principal component analysis
-1. Factor analysis
 1. t-SNE
 1. k-means
 1. Gaussian mixture
 1. Hidden Markov Models
+
+2024, Alexander Heimel
 
 Still to add in the future
 1. Variational auto-encoders
